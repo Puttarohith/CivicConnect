@@ -1,0 +1,6 @@
+{
+  "name": "CivicConnect",
+  "description": "Intelligent Civic Issue Reporting & Routing System with AI analysis, automated routing, duplicate detection, and civic analytics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
